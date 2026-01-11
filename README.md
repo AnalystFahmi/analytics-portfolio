@@ -1,2 +1,8 @@
-# analytics-portfolio
-Simple analytics case studies and learning notes
+# Analytics Portfolio
+
+This repository will contain simple, practical analytics case studies.
+
+Focus:
+- Business questions
+- Clear thinking
+- Reusable insights
